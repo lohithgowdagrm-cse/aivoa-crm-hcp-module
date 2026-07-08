@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+backend/app/__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+backend/crm.db
+backend/app/crm.db
+.env
+.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# OS
+.DS_Store
+Thumbs.db
